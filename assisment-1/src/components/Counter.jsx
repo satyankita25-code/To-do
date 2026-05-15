@@ -1,16 +1,4 @@
-//The counter value should start from 0.
-//Clicking the Increment button should increase the counter by 5.
-//Clicking the Decrement button should decrease the counter by 5.
-//When the counter value is 0, the Decrement button should be disabled.
-//If the counter value becomes greater than 20, display the message:
-//Maximum Limit Reached
-/*The application should contain:
-Heading
-Counter Display
-Increment Button
-Decrement Button
-Conditional Message
-*/
+
 
 import React from 'react'
 import { useState } from 'react'
